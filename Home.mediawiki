@@ -1,7 +1,8 @@
 Start EasyInvoice and change settings at start mask as demanded:
 
 adapt taxes, billing year & language:
-EasyInvoice
+![image](https://github.com/cpo1964/easyInvoice/assets/12582955/c03539c3-661f-447d-b594-ec54044ca928)
+
 Select tab Customers and create your first customer:
 
 activate the checkbox "Sender" for Customers who are the sender of an invoice
