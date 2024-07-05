@@ -1,9 +1,10 @@
 Start EasyInvoice and change settings at start mask as demanded:
 
-adapt taxes, billing year & language:
-![image](https://github.com/cpo1964/easyInvoice/assets/12582955/c03539c3-661f-447d-b594-ec54044ca928)
+**adapt taxes, billing year & language**
 
-Select tab Customers and create your first customer:
+![image](https://github.com/cpo1964/easyInvoice/assets/12582955/f700a6bc-b7b1-42a4-bd03-90415fa61fda)
+
+**Select tab Customers and create your first customer**
 
 activate the checkbox "Sender" for Customers who are the sender of an invoice
 fill field "Name" with "Joe"
@@ -11,7 +12,9 @@ fill field "Last Name" with "Sender"
 fill field "UID" with "AT123321"
 press button "Add"
 -> a new customer was created (and saved to database) and is now visible in the list of available customers
-newCustomer
+
+![image](https://github.com/cpo1964/easyInvoice/assets/12582955/ec658756-60c0-457a-90a5-b55772ed87a7)
+
 
 Now it's time to update the new customer with new adress, telephone and bank:
 
