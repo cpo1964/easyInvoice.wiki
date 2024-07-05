@@ -16,7 +16,7 @@ press button "Add"
 ![image](https://github.com/cpo1964/easyInvoice/assets/12582955/ec658756-60c0-457a-90a5-b55772ed87a7)
 
 
-Now it's time to update the new customer with new adress, telephone and bank:
+**Now it's time to update the new customer with new adress, telephone and bank**
 
 select the new customer from the list of available customers
 right of the field "Adress" press the button "Modify" (the button is active if the customer is selected)
@@ -24,13 +24,14 @@ fill adress fields with data of your customer's adress
 press button "Add"
 -> a new adress was created (and saved to database) and is now visible in the list of available adresses
 -> this list of adresses is ONLY available for the selected customer (each customer can have a unique list of adresses)
-newAdress
+
+![image](https://github.com/cpo1964/easyInvoice/assets/12582955/77d65eb3-0d84-486d-8f93-21868e3269e6)
 
 After pressing the button "Assign" the new created adress (or a selected one) will be the adress visible at the invoice.
 
 The same procedure should be done for the Telephone and the Bank.
 
-Select tab Articles and create your first article:
+**Select tab Articles and create your first article**
 
 fill field "Unit" with "hours"
 fill field "Description" with "my great service #1"
@@ -38,7 +39,8 @@ fill field "Price" with "99"
 fill field "Tax" with "20"
 press button "Add"
 -> a new article was created (and saved to database) and is now visible in the list of available articles
-newArticle
+
+![image](https://github.com/cpo1964/easyInvoice/assets/12582955/5f938b72-9eca-4423-9970-e70aef2bc213)
 
 Select tab Invoices and create your first invoice:
 After preparing customers and their adresses, banks and telephones it's really time to create the first invoice!
