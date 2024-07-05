@@ -1,6 +1,6 @@
-Start EasyInvoice and change settings at start mask as demanded:
+**Start EasyInvoice and change settings at start mask as demanded**
 
-**adapt taxes, billing year & language**
+adapt taxes, billing year & language
 
 ![image](https://github.com/cpo1964/easyInvoice/assets/12582955/f700a6bc-b7b1-42a4-bd03-90415fa61fda)
 
